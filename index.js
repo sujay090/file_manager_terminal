@@ -21,7 +21,7 @@ async function menu() {
         'Write File',
         'Exit'
     ]
-
+    console.clear();
     console.log(chalk.blue.bold(`\n 📂 File system manager \n`));
     options.forEach((option, index) => {
         console.log(chalk.yellow(`${index + 1} `) + chalk.white(option));
